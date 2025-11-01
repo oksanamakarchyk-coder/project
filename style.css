@@ -1,0 +1,44 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333;
+    margin: 40px;
+}
+
+/*Заголовок*/
+h1{
+    color: #0066сс;
+    text-align: center;
+}
+
+/*Перша літера абзацу*/
+p::first-letter{
+    font-size: 28px;
+    color: #cc8888;
+    font-weight: bold;
+}
+
+/* Виділення тексту */
+  p::selection {
+  background-color: #ffcc00;
+  color: #000;
+      }
+/* Список */
+ ul {
+list-style-type: circle;
+}
+
+li:nth-child(odd) {
+ background-color: #de5e5e;
+}
+
+/* Посилання */
+a {
+color: #4cf1db;
+text-decoration: none;
+font-weight: bold;
+}
+
+a:hover {
+color: #e5593a;
+}
